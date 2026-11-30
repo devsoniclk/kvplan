@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kvplan"
+version = "0.1.0"
+description = "Plan LLM inference capacity: weights + KV-cache memory, max concurrency, and bandwidth-bound decode speed for any model/GPU/quantization."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+keywords = ["llm", "inference", "kv-cache", "gpu", "capacity-planning", "vllm", "gqa", "mla"]
+
+[project.scripts]
+kvplan = "kvplan.cli:main"
