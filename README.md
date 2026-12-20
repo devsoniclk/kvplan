@@ -66,3 +66,9 @@ Throughput is an upper bound from the roofline model. Real engines (vLLM, SGLang
 ## License
 
 MIT
+
+## Tests
+
+```bash
+python3 -m unittest discover -s tests
+```
